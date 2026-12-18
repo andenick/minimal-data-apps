@@ -1,0 +1,14 @@
+{
+  "description": "Build small data apps and dashboards without single-page-app bloat: semantic HTML, Pico CSS, HTMX or FastHTML, Observable Framework loaders and Plot. Part of the Arcanum suite of Claude Code plugins.",
+  "name": "minimal-data-apps",
+  "owner": {
+    "name": "Arcanum suite maintainers"
+  },
+  "plugins": [
+    {
+      "description": "Build small data apps and dashboards without single-page-app bloat: semantic HTML, Pico CSS, HTMX or FastHTML, Observable Framework loaders and Plot.",
+      "name": "minimal-data-apps",
+      "source": "./plugins/minimal-data-apps"
+    }
+  ]
+}
